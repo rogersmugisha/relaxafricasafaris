@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796973043896,
+      "tag": "0000_safari_enquiries_and_staff_roles",
+      "breakpoints": true
+    }
+  ]
+}

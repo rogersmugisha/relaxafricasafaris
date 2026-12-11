@@ -1,23 +1,16 @@
-import { createFileRoute } from "@tanstack/react-router";
-
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
-export const Route = createFileRoute("/")({
-  component: Index,
-});
-
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
-}
+import {createFileRoute,Link,useNavigate} from '@tanstack/react-router';
+import {useState} from 'react';
+import {ArrowUpRight,ArrowDown,MapPin,CalendarDays,Users,Leaf,Check,ArrowRight} from 'lucide-react';
+import {Eyebrow,FinalCTA,TourCard,TextLink} from '@/components/site';
+import {photos,experiences,destinations,featuredSlugs,whyUs,pageHead} from '@/lib/travel';
+import tours from '@/lib/tour-catalog.json';
+export const Route=createFileRoute('/')({head:()=>({...pageHead('Discover Tanzania. Experience Africa.','Authentic Tanzania wildlife safaris, Kilimanjaro adventures and Zanzibar escapes, thoughtfully planned by a local team.',undefined,'/'),scripts:[{type:'application/ld+json',children:JSON.stringify({'@context':'https://schema.org','@type':'TravelAgency',name:'Relax Africa Tours & Safaris',url:'https://relaxafricasafari.com',telephone:'+255624050652',email:'relaxafricatourssafaris@gmail.com',areaServed:'Tanzania'})}]}),component:Home});
+function Home(){const navigate=useNavigate();const [experience,setExperience]=useState('tanzania-safaris');const [date,setDate]=useState('');const [travellers,setTravellers]=useState('2');const [ready,setReady]=useState(false);return <main>
+<section className="home-hero"><img className="hero-photo" src={photos.hero} alt="African buffalo in a golden Tanzania landscape" width="1920" height="1280" fetchPriority="high"/><div className="hero-shade"/><div className="hero-content wrap"><Eyebrow>AUTHENTIC TANZANIA. EXTRAORDINARY JOURNEYS.</Eyebrow><h1>Discover Tanzania.<br/><em>Experience Africa.</em></h1><p>From the wild heart of the Serengeti to the roof of Africa<br className="desktop-break"/> and the shores of Zanzibar. Your journey, our home.</p><div className="hero-buttons"><Link to="/categories/$slug" params={{slug:'tanzania-safaris'}} className="button button-bronze">Explore Our Safaris <ArrowUpRight size={18}/></Link><Link to="/plan" className="hero-secondary">Plan Your Journey <ArrowUpRight size={18}/></Link></div></div><div className="hero-bottom wrap"><a href="#introduction"><span className="down-circle"><ArrowDown size={16}/></span> A WORLD WAITING TO BE DISCOVERED</a><span><MapPin size={14}/> TANZANIA, EAST AFRICA</span></div></section>
+<form className="safari-search wrap" onSubmit={e=>{e.preventDefault();navigate({to:'/plan',search:{experience,date,adults:travellers}});}}><div><label htmlFor="experience"><MapPin size={16}/> YOUR EXPERIENCE</label><select id="experience" value={experience} onChange={e=>setExperience(e.target.value)}>{experiences.map(x=><option value={x.slug} key={x.slug}>{x.short}</option>)}</select></div><div><label htmlFor="arrival"><CalendarDays size={16}/> WHEN WOULD YOU LIKE TO GO?</label><input id="arrival" type="date" aria-label="Preferred arrival date" value={date} onChange={e=>setDate(e.target.value)}/></div><div><label htmlFor="travellers"><Users size={16}/> WHO’S COMING?</label><select id="travellers" value={travellers} onChange={e=>setTravellers(e.target.value)}>{[1,2,3,4,5,6].map(x=><option key={x} value={x}>{x} {x===1?'traveller':'travellers'}</option>)}</select></div><button onFocus={()=>setReady(true)} data-testid={ready?'search-ready':'safari-search'} className="button">Find My Adventure <ArrowRight size={18}/></button></form>
+<section id="introduction" className="intro-section wrap"><div className="intro-copy"><Eyebrow>WELCOME TO RELAX AFRICA</Eyebrow><h2>A place like no other.<br/><em>A journey that’s yours.</em></h2><p>Relax Africa Tours & Safaris is a locally owned Tanzanian travel company creating authentic wildlife safaris, Kilimanjaro adventures and Zanzibar escapes.</p><p>We live here. We know the hidden paths, the changing seasons, and the moments that stay with you. Let us share the Africa we call home.</p><TextLink to="/about">Our Story, Your Adventure</TextLink><div className="local-note"><Leaf size={20}/><span>Locally owned. Thoughtfully planned.<br/><strong>Travel with purpose.</strong></span></div></div><div className="intro-image"><img src={photos.elephant} alt="An elephant on the open plains of Tanzania" width="750" height="950" loading="lazy"/><div className="image-caption"><span>WILD PLACES. REAL CONNECTIONS.</span><span>Tanzania, through local eyes.</span></div><div className="image-stamp">ROOTED IN<br/><strong>TANZANIA</strong><span>Made for you</span></div></div></section>
+<section className="experience-section wrap"><div className="section-heading"><div><Eyebrow>FIND YOUR KIND OF EXTRAORDINARY</Eyebrow><h2>One country.<br/><em>Endless possibilities.</em></h2></div><p>Wildlife, mountain trails, island shores and meaningful connections. Discover the experience that speaks to you.</p></div><div className="experience-grid">{experiences.filter(x=>x.slug!=='cultural-tours').map((x,i)=><Link className="experience-card" key={x.slug} to="/categories/$slug" params={{slug:x.slug}}><img src={x.image} width="700" height="900" loading="lazy" alt={x.name}/><div className="experience-overlay"/><span className="experience-number">0{i+1}</span><div><span className="eyebrow">{x.label}</span><h3>{x.name}</h3><p>{x.places}</p><span className="experience-arrow"><ArrowUpRight size={20}/></span></div></Link>)}</div></section>
+<section className="journeys-section"><div className="wrap"><div className="section-heading"><div><Eyebrow>CAREFULLY CRAFTED. NEVER ORDINARY.</Eyebrow><h2>Journeys worth<br/><em>dreaming about.</em></h2></div><Link to="/categories/$slug" params={{slug:'tanzania-safaris'}} className="text-link">Explore all safaris <ArrowUpRight size={17}/></Link></div><div className="featured-tours">{featuredSlugs.slice(0,3).map(slug=>{const tour=tours.find(x=>x.slug===slug);return tour?<TourCard key={slug} tour={tour}/>:null;})}</div></div></section>
+<section className="destinations-section wrap"><div className="section-heading"><div><Eyebrow>THE PLACES THAT STAY WITH YOU</Eyebrow><h2>This is <em>Tanzania.</em></h2></div><p>Remarkable landscapes. Unforgettable encounters.<br/>Let your curiosity lead the way.</p></div><div className="destination-grid">{destinations.slice(0,3).map(x=><Link className="destination-card" key={x.slug} to="/destinations/$slug" params={{slug:x.slug}}><img src={x.image} width="900" height="650" loading="lazy" alt={x.name}/><div className="experience-overlay"/><h3>{x.name}<ArrowUpRight size={21}/></h3></Link>)}</div><div className="other-destinations">{destinations.slice(3).map(x=><Link key={x.slug} to="/destinations/$slug" params={{slug:x.slug}}>{x.name}<ArrowUpRight size={15}/></Link>)}</div></section>
+<section className="why-section"><div className="wrap why-grid"><div><Eyebrow>THE RELAX AFRICA DIFFERENCE</Eyebrow><h2>Not just a trip.<br/><em>A personal connection.</em></h2><p>People who know the land. Journeys designed around you.<br/>Genuine care, from your first hello to your last goodbye.</p><TextLink to="/about">Why Travel With Us</TextLink></div><div className="why-points">{whyUs.map(x=><div key={x}><Check size={18}/><span>{x}</span></div>)}</div></div></section><FinalCTA/>
+</main>}

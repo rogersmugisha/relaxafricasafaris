@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep fixed travel navigation and design metadata in src/lib/travel.ts; store original tour/article prose as individually fetched CDN documents to avoid loading the collection into worker memory.
+- Preserve original /booking/:slug, /categories/:slug and article paths with file-based TanStack routes so indexed URLs continue to work.
+- All enquiry submissions use server validation and a unique submission key; only an enquiry reference is returned so visitor data remains private.
+- Staff operations require authenticated server middleware and a user_roles admin check, with matching RLS policies; role assignment is never self-service.
+- Use original photography through CDN asset pointers, with a priority hero and reserved lazy image sizes, to retain authenticity and avoid layout shifts.
