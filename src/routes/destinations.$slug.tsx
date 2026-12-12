@@ -1,0 +1,5 @@
+import {createFileRoute,Link,notFound} from '@tanstack/react-router';
+import {PageHero} from '@/components/site';
+import {destinations,pageHead} from '@/lib/travel';
+export const Route=createFileRoute('/destinations/$slug')({loader:({params})=>{const item=destinations.find(x=>x.slug===params.slug);if(!item)throw notFound();return item;},head:({loaderData:x})=>pageHead(x?.name??'Destinations',x?.description??'Discover Tanzania.',x?.image,x?`/destinations/${x.slug}`:undefined),errorComponent:()=> <main className="form-page wrap"><h1>Unable to load this destination</h1></main>,notFoundComponent:()=> <main className="form-page wrap"><h1>Destination not found</h1></main>,component:Destination});
+function Destination(){const x=Route.useLoaderData();return <main><PageHero title={x.name} description={x.description} image={x.image} label="DISCOVER TANZANIA"/><section className="content-section wrap"><h2>Explore {x.name}</h2><p>{x.description}</p><Link className="button" to="/categories/$slug" params={{slug:x.category}}>Explore journeys</Link></section></main>}

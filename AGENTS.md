@@ -35,3 +35,5 @@ use the editor.
 - All enquiry submissions use server validation and a unique submission key; only an enquiry reference is returned so visitor data remains private.
 - Staff operations require authenticated server middleware and a user_roles admin check, with matching RLS policies; role assignment is never self-service.
 - Use original photography through CDN asset pointers, with a priority hero and reserved lazy image sizes, to retain authenticity and avoid layout shifts.
+
+- Keep navigation presentation and typography in src/styles.css with semantic colors; the floating masthead switches to an editorial menu before desktop links become crowded.
