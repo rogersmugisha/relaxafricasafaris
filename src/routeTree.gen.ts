@@ -14,6 +14,7 @@ import { Route as SlugRouteImport } from './routes/$slug'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as EnquiryConfirmationRouteImport } from './routes/enquiry-confirmation'
 import { Route as PlanRouteImport } from './routes/plan'
 import { Route as BookingSlugRouteImport } from './routes/booking.$slug'
 import { Route as CategoriesSlugRouteImport } from './routes/categories.$slug'
@@ -43,6 +44,11 @@ const AuthRoute = AuthRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnquiryConfirmationRoute = EnquiryConfirmationRouteImport.update({
+  id: '/enquiry-confirmation',
+  path: '/enquiry-confirmation',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PlanRoute = PlanRouteImport.update({
@@ -78,6 +84,7 @@ export interface FileRoutesByFullPath {
   '/about': typeof AboutRoute
   '/auth': typeof AuthRoute
   '/contact': typeof ContactRoute
+  '/enquiry-confirmation': typeof EnquiryConfirmationRoute
   '/plan': typeof PlanRoute
   '/booking/$slug': typeof BookingSlugRoute
   '/categories/$slug': typeof CategoriesSlugRoute
@@ -90,6 +97,7 @@ export interface FileRoutesByTo {
   '/about': typeof AboutRoute
   '/auth': typeof AuthRoute
   '/contact': typeof ContactRoute
+  '/enquiry-confirmation': typeof EnquiryConfirmationRoute
   '/plan': typeof PlanRoute
   '/booking/$slug': typeof BookingSlugRoute
   '/categories/$slug': typeof CategoriesSlugRoute
@@ -103,6 +111,7 @@ export interface FileRoutesById {
   '/about': typeof AboutRoute
   '/auth': typeof AuthRoute
   '/contact': typeof ContactRoute
+  '/enquiry-confirmation': typeof EnquiryConfirmationRoute
   '/plan': typeof PlanRoute
   '/booking/$slug': typeof BookingSlugRoute
   '/categories/$slug': typeof CategoriesSlugRoute
@@ -117,6 +126,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/auth'
     | '/contact'
+    | '/enquiry-confirmation'
     | '/plan'
     | '/booking/$slug'
     | '/categories/$slug'
@@ -129,6 +139,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/auth'
     | '/contact'
+    | '/enquiry-confirmation'
     | '/plan'
     | '/booking/$slug'
     | '/categories/$slug'
@@ -141,6 +152,7 @@ export interface FileRouteTypes {
     | '/about'
     | '/auth'
     | '/contact'
+    | '/enquiry-confirmation'
     | '/plan'
     | '/booking/$slug'
     | '/categories/$slug'
@@ -154,6 +166,7 @@ export interface RootRouteChildren {
   AboutRoute: typeof AboutRoute
   AuthRoute: typeof AuthRoute
   ContactRoute: typeof ContactRoute
+  EnquiryConfirmationRoute: typeof EnquiryConfirmationRoute
   PlanRoute: typeof PlanRoute
   BookingSlugRoute: typeof BookingSlugRoute
   CategoriesSlugRoute: typeof CategoriesSlugRoute
@@ -196,6 +209,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/enquiry-confirmation': {
+      id: '/enquiry-confirmation'
+      path: '/enquiry-confirmation'
+      fullPath: '/enquiry-confirmation'
+      preLoaderRoute: typeof EnquiryConfirmationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/plan': {
@@ -242,6 +262,7 @@ const rootRouteChildren: RootRouteChildren = {
   AboutRoute: AboutRoute,
   AuthRoute: AuthRoute,
   ContactRoute: ContactRoute,
+  EnquiryConfirmationRoute: EnquiryConfirmationRoute,
   PlanRoute: PlanRoute,
   BookingSlugRoute: BookingSlugRoute,
   CategoriesSlugRoute: CategoriesSlugRoute,

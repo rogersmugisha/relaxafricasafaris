@@ -21,12 +21,14 @@ export type Database = {
           arrival_date: string
           budget: string
           children: number
+          children_ages: number[]
           country: string
           created_at: string
           departure_date: string
           destination: string
           email: string
           experience: string
+          flexible_dates: boolean
           full_name: string
           id: string
           internal_notes: string
@@ -36,6 +38,7 @@ export type Database = {
           requests: string
           status: string
           submission_key: string
+          whatsapp: string
         }
         ComputedFields: never
         Insert: {
@@ -44,12 +47,14 @@ export type Database = {
           arrival_date: string
           budget: string
           children?: number
+          children_ages?: number[]
           country: string
           created_at?: string
           departure_date: string
           destination: string
           email: string
           experience: string
+          flexible_dates?: boolean
           full_name: string
           id?: string
           internal_notes?: string
@@ -59,6 +64,7 @@ export type Database = {
           requests?: string
           status?: string
           submission_key: string
+          whatsapp?: string
         }
         Update: {
           accommodation?: string
@@ -66,12 +72,14 @@ export type Database = {
           arrival_date?: string
           budget?: string
           children?: number
+          children_ages?: number[]
           country?: string
           created_at?: string
           departure_date?: string
           destination?: string
           email?: string
           experience?: string
+          flexible_dates?: boolean
           full_name?: string
           id?: string
           internal_notes?: string
@@ -81,6 +89,7 @@ export type Database = {
           requests?: string
           status?: string
           submission_key?: string
+          whatsapp?: string
         }
         Relationships: []
       }

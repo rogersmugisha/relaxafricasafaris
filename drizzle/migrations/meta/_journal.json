@@ -8,6 +8,13 @@
       "when": 1796973043896,
       "tag": "0000_safari_enquiries_and_staff_roles",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797295105439,
+      "tag": "0001_extend_safari_planner_preferences",
+      "breakpoints": true
     }
   ]
 }

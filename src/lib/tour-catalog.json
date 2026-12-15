@@ -1,33 +1,56 @@
 [
   {
     "slug": "1-day-mto-wa-mbu-cultural-tour",
-    "title": "1 Day Mto wa Mbu Cultural Tour \u2013 Discover Amazing Culture 2027 & 2028",
+    "title": "1 Day Mto wa Mbu Cultural Tour – Discover Amazing Culture 2027 & 2028",
     "category": "cultural-tours",
     "duration": "1 day",
-    "description": "Experience the authentic local life and Discover Amazing Culture of Tanzania on this 1 Day Mto wa Mbu Cultural Tour, a memorable day trip from Arusha to one of the country\u2019s most culturally diverse communities.",
+    "description": "Experience the authentic local life and Discover Amazing Culture of Tanzania on this 1 Day Mto wa Mbu Cultural Tour, a memorable day trip from Arusha to one of the country’s most culturally diverse communities.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/11/IMG-20261017-WA0009-600x600.webp",
     "contentUrl": "/__l5e/assets-v1/1c4ff6fd-37b2-4f0f-8199-076998cb47d1/1-day-mto-wa-mbu-cultural-tour.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/1-day-mto-wa-mbu-cultural-tour/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/1-day-mto-wa-mbu-cultural-tour/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "lake-manyara"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "1-day-shira-plateau-hike",
-    "title": "1 Day Shira Plateau Hike \u2013 Explore the Beautiful Highlands of Kilimanjaro",
+    "title": "1 Day Shira Plateau Hike – Explore the Beautiful Highlands of Kilimanjaro",
     "category": "day-trips",
     "duration": "1 day",
-    "description": "Discover the beauty of Mount Kilimanjaro with our 1 Day Shira Plateau Hike, an unforgettable adventure that takes you into one of the mountain\u2019s most scenic high-altitude landscapes without attempting to reach the summit..",
+    "description": "Discover the beauty of Mount Kilimanjaro with our 1 Day Shira Plateau Hike, an unforgettable adventure that takes you into one of the mountain’s most scenic high-altitude landscapes without attempting to reach the summit.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/04/Images-21-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/81d1005d-588a-4f6a-89f0-6596c2c39e0a/1-day-shira-plateau-hike.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/1-day-shira-plateau-hike/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/1-day-shira-plateau-hike/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "12-days-kilimanjaro-and-safari-combo",
-    "title": "Wonderful 12 Days Kilimanjaro and Safari Combo 2026, 2027 & 2028 \u2013 Machame, Serengeti & Ngorongoro",
+    "title": "Wonderful 12 Days Kilimanjaro and Safari Combo 2026, 2027 & 2028 – Machame, Serengeti & Ngorongoro",
     "category": "trekking",
     "duration": "12 days",
-    "description": "The Wonderful 12 Days Kilimanjaro and Safari Combo 2026, 2027 & 2028 combines two unforgettable Tanzanian adventures: climbing Mount Kilimanjaro through the famous 6-day Machame Route and exploring the incredible wildlife of Seren",
+    "description": "The Wonderful 12 Days Kilimanjaro and Safari Combo 2026, 2027 & 2028 combines two unforgettable Tanzanian adventures: climbing Mount Kilimanjaro through the famous 6-day Machame Route and exploring the incredible wildlife of Serengeti National Park and Ngorongoro Crater.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/03/Images-52-1-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/e708d934-0f8a-4090-b725-82f0dccabf0b/12-days-kilimanjaro-and-safari-combo.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/12-days-kilimanjaro-and-safari-combo/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/12-days-kilimanjaro-and-safari-combo/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "12days-safari-and-zanzibar-honeymoon",
@@ -37,37 +60,85 @@
     "description": "The 12 Days Tanzania Safari and Zanzibar Honeymoon is a wonderful romantic journey designed for couples who want to combine exciting African wildlife adventures with relaxing tropical beach experiences.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/steptodown.com347679-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/ebbe00af-a0b3-477e-87fc-6c8f3e1b3695/12days-safari-and-zanzibar-honeymoon.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/12days-safari-and-zanzibar-honeymoon/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/12days-safari-and-zanzibar-honeymoon/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [
+      "Honeymoon",
+      "Safari & beach"
+    ],
+    "season": ""
   },
   {
     "slug": "13-days-tanzania-safari-zanzibar",
     "title": "13 Days Tanzania Safari + Zanzibar 2026,2027,2028: The Ultimate Luxury Wildlife & Island Escape",
     "category": "zanzibar",
     "duration": "13 days",
-    "description": "13 Days Tanzania Safari + Zanzibar 2026,2027,2028 is one of the most rewarding East African journeys for travelers who want to experience both the dramatic wildlife landscapes of northern Tanzania and the relaxing white beaches of",
+    "description": "13 Days Tanzania Safari + Zanzibar 2026,2027,2028 is one of the most rewarding East African journeys for travelers who want to experience both the dramatic wildlife landscapes of northern Tanzania and the relaxing white beaches of Zanzibar.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/04/Images-34-1-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/069d1928-ab9e-4664-9932-a6842ac7caf6/13-days-tanzania-safari-zanzibar.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/13-days-tanzania-safari-zanzibar/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/13-days-tanzania-safari-zanzibar/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "lake-manyara",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [
+      "Safari & beach"
+    ],
+    "season": ""
   },
   {
     "slug": "2-days-ol-doinyo-lengai-climb",
     "title": "2 Days Ol Doinyo Lengai Climb \\| Lake Natron Adventure",
     "category": "trekking",
     "duration": "2 Days",
-    "description": "Known to the Maasai as the \u201cMountain of God,\u201d Ol Doinyo Lengai is Tanzania\u2019s only active volcano, and one of the strangest on Earth.",
+    "description": "Known to the Maasai as the “Mountain of God,” Ol Doinyo Lengai is Tanzania’s only active volcano, and one of the strangest on Earth.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/09/Lake-Natron-the-Featured-Image-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/0418e7f8-02d6-40be-b435-0c27bc220e87/2-days-ol-doinyo-lengai-climb.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/2-days-ol-doinyo-lengai-climb/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/2-days-ol-doinyo-lengai-climb/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "3-days-zanzibar-beach-holiday-2027",
-    "title": "3 Days Zanzibar Beach Holiday 2026, 2027 & 2028 \u2013 A Perfect Quick Island Escape",
+    "title": "3 Days Zanzibar Beach Holiday 2026, 2027 & 2028 – A Perfect Quick Island Escape",
     "category": "zanzibar",
     "duration": "3 Days",
-    "description": "Short on time but craving the sun, sand, and turquoise waters of the Indian Ocean? The 3 Days Zanzibar Beach Holiday 2026, 2027 & 2028 is a perfect quick island escape, designed for travelers who want a genuine taste of Zanzibar w",
+    "description": "Short on time but craving the sun, sand, and turquoise waters of the Indian Ocean?",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/03/Images-114-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/530caf0a-0740-40cd-9913-13c44e7b1e97/3-days-zanzibar-beach-holiday-2027.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/3-days-zanzibar-beach-holiday-2027/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/3-days-zanzibar-beach-holiday-2027/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [
+      "Honeymoon",
+      "Family",
+      "Solo",
+      "Safari & beach"
+    ],
+    "season": ""
   },
   {
     "slug": "4-days-afcon-zanzibar-beach-holiday",
@@ -77,57 +148,116 @@
     "description": "Make your AFCON 2027 visit to East Africa even more memorable with our 4 Days AFCON Zanzibar Beach Holiday, a short island escape combining cultural discovery, beautiful beaches and relaxing moments along the Indian Ocean.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/steptodown.com995529-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/241187df-903c-48a0-a086-14e0fbb277a2/4-days-afcon-zanzibar-beach-holiday.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/4-days-afcon-zanzibar-beach-holiday/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/4-days-afcon-zanzibar-beach-holiday/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "4-days-safari-for-solo-travellers",
-    "title": "4 Days Tanzania Safari for Solo Travellers 2027 & 2028 \u2013 An Incredible Private Wildlife Adventure",
+    "title": "4 Days Tanzania Safari for Solo Travellers 2027 & 2028 – An Incredible Private Wildlife Adventure",
     "category": "tanzania-safaris",
     "duration": "4 days",
-    "description": "Experience the beauty of Tanzania\u2019s wilderness on this 4 Days Tanzania Safari for Solo Travellers, an exciting private wildlife adventure designed for individuals who want to explore Africa at their own pace.",
+    "description": "Experience the beauty of Tanzania’s wilderness on this 4 Days Tanzania Safari for Solo Travellers, an exciting private wildlife adventure designed for individuals who want to explore Africa at their own pace.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/09/Calvin-season-600x600.webp",
     "contentUrl": "/__l5e/assets-v1/56db187d-f5fc-4c5d-91e7-5ca6ddde65c0/4-days-safari-for-solo-travellers.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/4-days-safari-for-solo-travellers/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/4-days-safari-for-solo-travellers/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "lake-manyara",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [
+      "Solo"
+    ],
+    "season": ""
   },
   {
     "slug": "4-days-zanzibar-beach-holiday",
-    "title": "4 Days Zanzibar Beach Holiday \u2013 Stone Town & Beach Escape 2027-2028",
+    "title": "4 Days Zanzibar Beach Holiday – Stone Town & Beach Escape 2027-2028",
     "category": "zanzibar",
     "duration": "4 days",
-    "description": "!4 Days Zanzibar Beach Holiday.",
+    "description": "Experience the beauty of Zanzibar with our Ultimate 4 Days Zanzibar Beach Holiday, a short island getaway combining cultural exploration, fascinating spice experiences, and relaxing moments along the island’s beautiful beaches.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/09/Stonetown-600x600.avif",
     "contentUrl": "/__l5e/assets-v1/88b5c5d9-c982-46ec-b775-9770fe34f154/4-days-zanzibar-beach-holiday.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/4-days-zanzibar-beach-holiday/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/4-days-zanzibar-beach-holiday/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "5-days-afcon-zanzibar-beach-holiday",
-    "title": "5 Days AFCON Zanzibar Beach Holiday \u2013 Amazing 2027 Escape",
+    "title": "5 Days AFCON Zanzibar Beach Holiday – Amazing 2027 Escape",
     "category": "zanzibar",
     "duration": "5 days",
     "description": "Make your visit to East Africa during the 2027 Africa Cup of Nations season even more memorable with a tropical getaway to Zanzibar.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/03/Images-107-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/aaff472b-5f95-4751-b9a2-25e3c07e3446/5-days-afcon-zanzibar-beach-holiday.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/5-days-afcon-zanzibar-beach-holiday/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/5-days-afcon-zanzibar-beach-holiday/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "5-days-tanzania-wildlife-safari",
-    "title": "The Best 5 Days Tanzania Wildlife Safari 2027 & 2028 \u2013 Tarangire, Serengeti & Ngorongoro",
+    "title": "The Best 5 Days Tanzania Wildlife Safari 2027 & 2028 – Tarangire, Serengeti & Ngorongoro",
     "category": "tanzania-safaris",
     "duration": "5 days",
-    "description": "!2 Days Serengeti Safari from Zanzibar.",
+    "description": "A five-day Tanzania wildlife journey. Ask our local team to tailor the itinerary around your travel dates.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/7xm.xyz578804-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/4e675602-1c72-436c-a47e-fb355325579e/5-days-tanzania-wildlife-safari.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/5-days-tanzania-wildlife-safari/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/5-days-tanzania-wildlife-safari/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "5-days-zanzibar-beach-holiday",
-    "title": "5 Days Zanzibar Beach Holiday \u2013 Perfect Island Escape",
+    "title": "5 Days Zanzibar Beach Holiday – Perfect Island Escape",
     "category": "zanzibar",
     "duration": "5 Days",
-    "description": "The 5 Days Zanzibar Beach Holiday is a \u201c Perfect Island Escape\u201d for travelers who want warm water, soft white sand, and a taste of Swahili culture without rushing.",
+    "description": "The 5 Days Zanzibar Beach Holiday is a “ Perfect Island Escape” for travelers who want warm water, soft white sand, and a taste of Swahili culture without rushing.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/03/Images-106-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/2c473af9-989d-40e0-a563-ff106ce4d7c4/5-days-zanzibar-beach-holiday.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/5-days-zanzibar-beach-holiday/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/5-days-zanzibar-beach-holiday/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [
+      "Honeymoon",
+      "Family",
+      "Safari & beach"
+    ],
+    "season": ""
   },
   {
     "slug": "5-days-zanzibar-family-beach-holiday",
@@ -137,157 +267,315 @@
     "description": "Enjoy a memorable 5 Days Zanzibar Family Beach Holiday designed for parents and children of all ages.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/03/Images-31-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/bb76f4fc-6777-4371-8288-08550dffb822/5-days-zanzibar-family-beach-holiday.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/5-days-zanzibar-family-beach-holiday/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/5-days-zanzibar-family-beach-holiday/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "zanzibar"
+    ],
+    "collections": [
+      "Family",
+      "Safari & beach"
+    ],
+    "season": ""
   },
   {
     "slug": "6-day-private-wildlife-cultural-tourism",
-    "title": "404",
+    "title": "6 Day Private Wildlife & Cultural Journey",
     "category": "cultural-tours",
-    "duration": "Tailor-made",
-    "description": "404.",
-    "image": "https://relaxafricasafari.com/wp-content/plugins/gtranslate/flags/svg/en.svg",
-    "contentUrl": "/__l5e/assets-v1/fbd0aed8-23ed-4354-a5ab-52cc754ac6c9/6-day-private-wildlife-cultural-tourism.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/6-day-private-wildlife-cultural-tourism/"
+    "duration": "6 days",
+    "description": "A proposed tailor-made 6-day journey, adapted around your dates and interests by our local team.",
+    "image": "",
+    "contentUrl": "/__l5e/assets-v1/80825825-5e52-4dc5-905c-fa52f7468e6d/6-day-private-wildlife-cultural-tourism-proposed.md",
+    "sourceUrl": "https://relaxafricasafari.com/booking/6-day-private-wildlife-cultural-tourism/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "tarangire",
+      "lake-manyara",
+      "ngorongoro"
+    ],
+    "collections": [],
+    "season": "",
+    "proposed": true
   },
   {
     "slug": "6-days-machame-route",
-    "title": "The best 6 Days Machame Route in 2026/2027 \u2013 Kilimanjaro Climbing",
+    "title": "The best 6 Days Machame Route in 2026/2027 – Kilimanjaro Climbing",
     "category": "trekking",
-    "duration": "6 days",
-    "description": "The 6 Days Machame Route is one of the most scenic and popular ways to climb Mount Kilimanjaro, offering an exciting journey through beautiful forests, open moorlands, rocky landscapes and high-altitude terrain before reaching Uhu",
+    "duration": "6 trekking days · 7 with arrival",
+    "description": "The 6 Days Machame Route is one of the most scenic and popular ways to climb Mount Kilimanjaro, offering an exciting journey through beautiful forests, open moorlands, rocky landscapes and high-altitude terrain before reaching Uhuru Peak at 5,895 metres.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/Marangu-Image-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/df658c57-2a1f-47d8-b051-3121ce16ce73/6-days-machame-route.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/6-days-machame-route/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/6-days-machame-route/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "6-days-marangu-route",
     "title": "Amazing 6 Days Marangu Route Kilimanjaro Climb 2026/2027/28",
     "category": "trekking",
-    "duration": "6 days",
+    "duration": "6 trekking days · arrival/departure extra",
     "description": "Experience an unforgettable mountain adventure with our 6 Days Marangu Route Kilimanjaro climb in 2026/2027/28.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/africa-high-tours-Lemosho-Machame--600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/0a7c4678-87d5-4e48-ad26-c8d1ac6271a2/6-days-marangu-route.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/6-days-marangu-route/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/6-days-marangu-route/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "6-days-safari-for-solo-travellers",
-    "title": "Best 6 Days Tanzania Safari for Solo Travellers 2027 & 2028 \u2013 An Incredible Wildlife Adventure",
+    "title": "Best 6 Days Tanzania Safari for Solo Travellers 2027 & 2028 – An Incredible Wildlife Adventure",
     "category": "tanzania-safaris",
     "duration": "6 days",
-    "description": "Discover the beauty of Tanzania on this Best 6 Days Tanzania Safari for Solo Travellers, an exciting private wildlife journey designed for individuals who want to explore Africa\u2019s wilderness with flexibility, comfort, and personal",
+    "description": "Discover the beauty of Tanzania on this Best 6 Days Tanzania Safari for Solo Travellers, an exciting private wildlife journey designed for individuals who want to explore Africa’s wilderness with flexibility, comfort, and personal attention.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/05/Images-45-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/e62799a5-456c-4c94-9106-5ee78f869869/6-days-safari-for-solo-travellers.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/6-days-safari-for-solo-travellers/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/6-days-safari-for-solo-travellers/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "lake-manyara",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [
+      "Solo",
+      "Migration"
+    ],
+    "season": ""
   },
   {
     "slug": "7-day-honeymooners-comfort-safari",
-    "title": "404",
+    "title": "7 Day Honeymooners Comfort Safari",
     "category": "tanzania-safaris",
-    "duration": "Tailor-made",
-    "description": "404.",
-    "image": "https://relaxafricasafari.com/wp-content/plugins/gtranslate/flags/svg/en.svg",
-    "contentUrl": "/__l5e/assets-v1/16c8ad82-6ca1-45af-8754-b4f04156c46a/7-day-honeymooners-comfort-safari.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/7-day-honeymooners-comfort-safari/"
+    "duration": "7 days",
+    "description": "A proposed tailor-made 7-day journey, adapted around your dates and interests by our local team.",
+    "image": "",
+    "contentUrl": "/__l5e/assets-v1/388984db-0191-4c03-bc50-74d9bca9634f/7-day-honeymooners-comfort-safari-proposed.md",
+    "sourceUrl": "https://relaxafricasafari.com/booking/7-day-honeymooners-comfort-safari/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "tarangire",
+      "serengeti",
+      "ngorongoro"
+    ],
+    "collections": [
+      "Honeymoon"
+    ],
+    "season": "",
+    "proposed": true
   },
   {
     "slug": "7-days-afcon-kilimanjaro-climb",
-    "title": "7 Days AFCON Kilimanjaro Climb via Machame \u2013 Amazing 2027 Adventure",
+    "title": "7 Days AFCON Kilimanjaro Climb via Machame – Amazing 2027 Adventure",
     "category": "trekking",
     "duration": "7 days",
-    "description": "Take on one of Africa\u2019s most exciting mountain adventures with our 7 Days AFCON Kilimanjaro Climb via Machame \u2013 Amazing 2027 Adventure.",
+    "description": "Take on one of Africa’s most exciting mountain adventures with our 7 Days AFCON Kilimanjaro Climb via Machame – Amazing 2027 Adventure.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/04/Images-16-1-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/9158d30d-71e4-4ef9-89e5-78005f16d75d/7-days-afcon-kilimanjaro-climb.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/7-days-afcon-kilimanjaro-climb/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/7-days-afcon-kilimanjaro-climb/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "7-days-kenya-and-tanzania-fly-in",
-    "title": "7 Days Kenya and Tanzania Fly-in Migration Safari 2026, 2027 & 2028 \u2013 A Perfect Masai Mara & Serengeti Adventure",
+    "title": "7 Days Kenya and Tanzania Fly-in Migration Safari 2026, 2027 & 2028 – A Perfect Masai Mara & Serengeti Adventure",
     "category": "tanzania-safaris",
     "duration": "7 days",
     "description": "The 7 Days Kenya and Tanzania Fly-in Migration Safari 2026, 2027 & 2028 is a perfect Masai Mara and Serengeti adventure for travelers who want to follow the Great Migration across two countries without wasting days on the road.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/steptodown.com227828-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/01ad64d8-d596-45ce-8c1e-68d70d9010b3/7-days-kenya-and-tanzania-fly-in.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/7-days-kenya-and-tanzania-fly-in/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/7-days-kenya-and-tanzania-fly-in/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [
+      "Family",
+      "Migration"
+    ],
+    "season": ""
   },
   {
     "slug": "7-days-safari-for-solo-travellers",
-    "title": "Best 7 Days Tanzania Safari for Solo Travellers 2027 & 2028 \u2013 An Amazing Wildlife Experience",
+    "title": "Best 7 Days Tanzania Safari for Solo Travellers 2027 & 2028 – An Amazing Wildlife Experience",
     "category": "tanzania-safaris",
     "duration": "7 days",
-    "description": "Experience the beauty of Tanzania\u2019s wilderness with this 7 Days Tanzania Safari for Solo Travellers, designed for independent travellers who want to discover Africa\u2019s remarkable wildlife, landscapes and national parks.",
+    "description": "Experience the beauty of Tanzania’s wilderness with this 7 Days Tanzania Safari for Solo Travellers, designed for independent travellers who want to discover Africa’s remarkable wildlife, landscapes and national parks.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/10/Elephants-and-Baobab-in-Tarangire-600x600.webp",
     "contentUrl": "/__l5e/assets-v1/9c11a7e6-da72-43a0-8382-6eaa4413ec8f/7-days-safari-for-solo-travellers.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/7-days-safari-for-solo-travellers/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/7-days-safari-for-solo-travellers/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "zanzibar"
+    ],
+    "collections": [
+      "Solo"
+    ],
+    "season": ""
   },
   {
     "slug": "7-days-tanzania-wildlife-safari",
-    "title": "The best 7 Days Tanzania wildlife Safari in 2027/2028 \u2013 Explore the Iconic Parks",
+    "title": "The best 7 Days Tanzania wildlife Safari in 2027/2028 – Explore the Iconic Parks",
     "category": "tanzania-safaris",
     "duration": "7 days",
-    "description": "Experience the beauty of Tanzania on this 7 Days Tanzania Wildlife Safari, an exciting journey through four remarkable destinations in the country\u2019s famous Northern Safari Circuit.",
+    "description": "Experience the beauty of Tanzania on this 7 Days Tanzania Wildlife Safari, an exciting journey through four remarkable destinations in the country’s famous Northern Safari Circuit.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2025/12/Safari-Trekking-7.png",
     "contentUrl": "/__l5e/assets-v1/3447ab06-88a4-49e2-970f-253237de31be/7-days-tanzania-wildlife-safari.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/7-days-tanzania-wildlife-safari/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/7-days-tanzania-wildlife-safari/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "lake-manyara",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "8-days-lemosho-route-kilimanjaro-2",
-    "title": "8 Days Lemosho Route 2026, 2027, 2028 \u2013 Scenic Kilimanjaro Trekking Adventure",
+    "title": "8 Days Lemosho Route 2026, 2027, 2028 – Scenic Kilimanjaro Trekking Adventure",
     "category": "trekking",
     "duration": "8 Days",
-    "description": "# !Kilimanjaro bestigning \u2013 Lemoshoruten med dansk rejseleder | Kipling Travel.",
+    "description": "# # 8 Days Lemosho Route 2026, 2027, 2028 – Scenic Kilimanjaro Trekking Adventure Experience the 8 Days Lemosho Route on Mount Kilimanjaro, one of Tanzania’s most scenic and rewarding trekking routes.",
     "image": "https://images.openai.com/static-rsc-4/UzJvfFpi28KpvdhHZuhRhPK6dxIWIW6t3vQ0WgDPxx0aJYdmLT-z81HpeCdWOGQGvUdKOZM04LL32vccOMs_NpSJ-Z1Q1Z2VuGn7veGUL3eUByw81g5auVttgwD4FsKC5J4xlbuA6YTIH7QO5ZYyCZxsM2SGcexGuCaMitWnplhXQSLJhfERfkq7zgcMYAv1?purpose=fullsize",
     "contentUrl": "/__l5e/assets-v1/41ade540-f460-4aea-97d7-494008274346/8-days-lemosho-route-kilimanjaro-2.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/8-days-lemosho-route-kilimanjaro-2/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/8-days-lemosho-route-kilimanjaro-2/",
+    "available": true,
+    "duplicateOf": "8-days-lemosho-route-kilimanjaro",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "8-days-lemosho-route-kilimanjaro",
-    "title": "8 Days Lemosho Route 2026, 2027, 2028 \u2013 Scenic Kilimanjaro Trekking Adventure",
+    "title": "8 Days Lemosho Route 2026, 2027, 2028 – Scenic Kilimanjaro Trekking Adventure",
     "category": "trekking",
     "duration": "8 Days",
-    "description": "The Lemosho Route is one of the most beautiful approaches to Mount Kilimanjaro, offering a truly Scenic Kilimanjaro Trekking Adventure through some of the mountain\u2019s most diverse and untouched terrain.",
+    "description": "The Lemosho Route is one of the most beautiful approaches to Mount Kilimanjaro, offering a truly Scenic Kilimanjaro Trekking Adventure through some of the mountain’s most diverse and untouched terrain.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/04/Images-44-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/45137ea4-98e0-4b9e-ab39-6b04f44ee640/8-days-lemosho-route-kilimanjaro.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/8-days-lemosho-route-kilimanjaro/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/8-days-lemosho-route-kilimanjaro/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "8-days-rongai-route-kilimanjaro",
-    "title": "The best 8 Days Rongai Route \u2013 Kilimanjaro Climbing 2026/2027",
+    "title": "The best 8 Days Rongai Route – Kilimanjaro Climbing 2026/2027",
     "category": "trekking",
     "duration": "8 days",
-    "description": "Climb Mount Kilimanjaro via the 8 Days Rongai Route \u2013 Kilimanjaro Climbing 2026/2027, a memorable trekking adventure that approaches Africa\u2019s highest mountain from the northern side near the Kenya border.",
+    "description": "Climb Mount Kilimanjaro via the 8 Days Rongai Route – Kilimanjaro Climbing 2026/2027, a memorable trekking adventure that approaches Africa’s highest mountain from the northern side near the Kenya border.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/7xm.xyz360417-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/412f3762-e636-4574-9c7a-762ab730da15/8-days-rongai-route-kilimanjaro.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/8-days-rongai-route-kilimanjaro/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/8-days-rongai-route-kilimanjaro/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "8-days-safari-for-solo-travellers",
-    "title": "Best 8 Days Tanzania Safari for Solo Travellers 2027 & 2028 \u2013 An Unforgettable Wildlife Journey",
+    "title": "Best 8 Days Tanzania Safari for Solo Travellers 2027 & 2028 – An Unforgettable Wildlife Journey",
     "category": "tanzania-safaris",
     "duration": "8 days",
     "description": "Discover the extraordinary beauty of Tanzania with this 8 Days Tanzania Safari for Solo Travellers, an unforgettable wildlife adventure through Tarangire National Park, Serengeti National Park and the Ngorongoro Crater.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/04/Images-47-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/9ec360a9-ecbd-4b91-8d54-a0eb484de552/8-days-safari-for-solo-travellers.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/8-days-safari-for-solo-travellers/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/8-days-safari-for-solo-travellers/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "zanzibar"
+    ],
+    "collections": [
+      "Solo"
+    ],
+    "season": ""
   },
   {
     "slug": "afcon-kilimanjaro-climb-via-lemosho",
-    "title": "8 Days AFCON Kilimanjaro Climb via Lemosho \u2013 Amazing 2027 Adventure",
+    "title": "8 Days AFCON Kilimanjaro Climb via Lemosho – Amazing 2027 Adventure",
     "category": "trekking",
     "duration": "8 days",
     "description": "Make your visit to Tanzania during the 2027 Africa Cup of Nations (AFCON) even more memorable with an unforgettable adventure on Mount Kilimanjaro.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/09/camp-based-accomodation-scaled-e1789043359738-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/960c7a56-54e9-4044-951b-318448049728/afcon-kilimanjaro-climb-via-lemosho.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/afcon-kilimanjaro-climb-via-lemosho/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/afcon-kilimanjaro-climb-via-lemosho/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "afcon-kilimanjaro-climb-via-marangu",
-    "title": "6 Days AFCON Kilimanjaro Climb via Marangu \u2013 Incredible 2027 Adventure",
+    "title": "6 Days AFCON Kilimanjaro Climb via Marangu – Incredible 2027 Adventure",
     "category": "trekking",
     "duration": "6 Days",
     "description": "Make your visit to Tanzania during the 2027 Africa Cup of Nations (AFCON) even more memorable with an incredible mountain adventure.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/Top-best-kilimanjaro-group-joining-2025-2026-7-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/0c33d974-3be3-4a02-b761-57df4f83ae70/afcon-kilimanjaro-climb-via-marangu.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/afcon-kilimanjaro-climb-via-marangu/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/afcon-kilimanjaro-climb-via-marangu/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "best-3-days-bird-watching-safari",
@@ -297,7 +585,15 @@
     "description": "This 3 Days Bird Watching experience is designed for travellers who want to explore the remarkable birdlife of northern Tanzania in a short but rewarding journey.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/12/birds-in-Tanzania-600x600.png",
     "contentUrl": "/__l5e/assets-v1/2151ab3f-f665-43a1-b299-2bce69cef933/best-3-days-bird-watching-safari.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/best-3-days-bird-watching-safari/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/best-3-days-bird-watching-safari/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "tarangire",
+      "lake-manyara"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "best-4-days-bird-watching-safari",
@@ -307,77 +603,169 @@
     "description": "This 4 Days Bird Watching Safari takes you through three remarkable birding environments in northern Tanzania: Tarangire National Park, Lake Manyara National Park and the Ngorongoro Crater.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/12/Flamingos.webp",
     "contentUrl": "/__l5e/assets-v1/4bdd0ad9-7c7d-47a0-9988-c79ef67317ea/best-4-days-bird-watching-safari.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/best-4-days-bird-watching-safari/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/best-4-days-bird-watching-safari/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "ngorongoro",
+      "tarangire",
+      "lake-manyara"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "best-5-days-june-safari",
-    "title": "Best 5 Days June Safari 2027 & 2028 \u2013 An Amazing Serengeti Migration Experience",
+    "title": "Best 5 Days June Safari 2027 & 2028 – An Amazing Serengeti Migration Experience",
     "category": "tanzania-safaris",
     "duration": "5 days",
-    "description": "Discover the beauty of Tanzania\u2019s wilderness with this 5 Days June Safari, a wildlife adventure combining Tarangire National Park with the Central and Western Serengeti.",
+    "description": "Discover the beauty of Tanzania’s wilderness with this 5 Days June Safari, a wildlife adventure combining Tarangire National Park with the Central and Western Serengeti.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/10/Elephants-and-Baobab-in-Tarangire-600x600.webp",
     "contentUrl": "/__l5e/assets-v1/b9f7a8ef-7998-4222-9bc0-8304bf2ba8e4/best-5-days-june-safari.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/best-5-days-june-safari/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/best-5-days-june-safari/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire"
+    ],
+    "collections": [
+      "Migration"
+    ],
+    "season": "June"
   },
   {
     "slug": "best-5-days-safari-for-solo-travel",
-    "title": "Best 5 Days Tanzania Safari for Solo Travellers 2027 & 2028 \u2013 Private Wildlife Journey",
+    "title": "Best 5 Days Tanzania Safari for Solo Travellers 2027 & 2028 – Private Wildlife Journey",
     "category": "tanzania-safaris",
     "duration": "5 days",
-    "description": "Discover the incredible wildlife and natural beauty of Tanzania on this 5 Days Tanzania Safari for Solo Travellers, a private safari experience designed for individuals who want to explore Africa\u2019s wilderness with comfort, flexibi",
+    "description": "Discover the incredible wildlife and natural beauty of Tanzania on this 5 Days Tanzania Safari for Solo Travellers, a private safari experience designed for individuals who want to explore Africa’s wilderness with comfort, flexibility, and personal attention.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/03/Images-23-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/d2cba617-2936-4022-9dd8-25738d14f29f/best-5-days-safari-for-solo-travel.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/best-5-days-safari-for-solo-travel/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/best-5-days-safari-for-solo-travel/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "lake-manyara",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [
+      "Solo"
+    ],
+    "season": ""
   },
   {
     "slug": "best-7-days-june-safari-2027-2028",
-    "title": "Best 7 Days June Safari 2027 & 2028 \u2013 An Incredible Serengeti Migration Adventure",
+    "title": "Best 7 Days June Safari 2027 & 2028 – An Incredible Serengeti Migration Adventure",
     "category": "tanzania-safaris",
     "duration": "8 days",
-    "description": "Discover Tanzania\u2019s remarkable wildlife and seasonal landscapes with this 7 Days June Safari, an exciting journey through Tarangire National Park, Central Serengeti and the Western Serengeti.",
+    "description": "Discover Tanzania’s remarkable wildlife and seasonal landscapes with this 7 Days June Safari, an exciting journey through Tarangire National Park, Central Serengeti and the Western Serengeti.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/03/Images-60-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/0e8b8f04-93e0-40af-b88a-80ede3983fc1/best-7-days-june-safari-2027-2028.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/best-7-days-june-safari-2027-2028/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/best-7-days-june-safari-2027-2028/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire"
+    ],
+    "collections": [
+      "Migration"
+    ],
+    "season": "June"
   },
   {
     "slug": "best-8-days-june-safari-2027-2028",
-    "title": "Best 8 Days June Safari 2027 & 2028 \u2013 Unforgettable Serengeti Migration Experience",
+    "title": "Best 8 Days June Safari 2027 & 2028 – Unforgettable Serengeti Migration Experience",
     "category": "tanzania-safaris",
     "duration": "8 days",
-    "description": "Experience the beauty of Tanzania\u2019s wilderness with this 8 Days June Safari, an extended wildlife journey through Tarangire National Park, Central Serengeti and the Western Serengeti.",
+    "description": "Experience the beauty of Tanzania’s wilderness with this 8 Days June Safari, an extended wildlife journey through Tarangire National Park, Central Serengeti and the Western Serengeti.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/04/Wildlife-Images-9-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/54466ce2-6fb2-4d87-9818-2a23d263888f/best-8-days-june-safari-2027-2028.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/best-8-days-june-safari-2027-2028/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/best-8-days-june-safari-2027-2028/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire"
+    ],
+    "collections": [
+      "Migration"
+    ],
+    "season": "June"
   },
   {
     "slug": "best-8-days-ndutu-safari-in-february",
-    "title": "Best 8 Days Ndutu Safari in February 2027 & 2028 \u2013 An Incredible Calving Season Experience",
+    "title": "Best 8 Days Ndutu Safari in February 2027 & 2028 – An Incredible Calving Season Experience",
     "category": "tanzania-safaris",
     "duration": "8 days",
     "description": "Experience one of the most remarkable wildlife events in Africa with this 8 Days Ndutu Safari in February, a specially designed journey through Tarangire National Park, the Ndutu region and the spectacular Ngorongoro Crater.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/09/Ndutu-Safari-266-600x600.webp",
     "contentUrl": "/__l5e/assets-v1/d7bbdbd0-f2cf-4e05-92a4-11dfd7b504d0/best-8-days-ndutu-safari-in-february.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/best-8-days-ndutu-safari-in-february/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/best-8-days-ndutu-safari-in-february/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire"
+    ],
+    "collections": [
+      "Migration"
+    ],
+    "season": "February"
   },
   {
     "slug": "kilimanjaro-and-tanzania-safari",
     "title": "16 Days Kilimanjaro and Tanzania Safari Combo 2027-2028 : An Unforgettable African Adventure",
     "category": "trekking",
     "duration": "16 Days",
-    "description": "Experience the ultimate African adventure with our 16 Days Kilimanjaro and Tanzania Safari Combo 2027-2028, combining the challenge of climbing Mount Kilimanjaro via the scenic Lemosho Route with an unforgettable wildlife safari t",
+    "description": "Experience the ultimate African adventure with our 16 Days Kilimanjaro and Tanzania Safari Combo 2027-2028, combining the challenge of climbing Mount Kilimanjaro via the scenic Lemosho Route with an unforgettable wildlife safari through Tarangire, Serengeti and Ngorongoro Crater.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/04/Images-16-1-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/dbed0f41-9298-4992-b123-65553fcd430e/kilimanjaro-and-tanzania-safari.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/kilimanjaro-and-tanzania-safari/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/kilimanjaro-and-tanzania-safari/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "lake-chala-day-trip",
     "title": "Lake Chala Day Trip from Moshi or Arusha 2026/2027/2028: Amazing Crater Rim Walk, Kayaking and Picnic Lunch",
     "category": "day-trips",
     "duration": "1 day",
-    "description": "!Lake Chala Day Trip, Amazing Crater Rim Walk, Kayaking and Picnic Lunch.",
+    "description": "Our Lake Chala Day Trip from Moshi or Arusha 2026/2027/2028 takes you to one of Kilimanjaro’s best-kept secrets: a deep, turquoise crater lake hidden below steep forested walls on the border of Tanzania and Kenya.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/11/Lake-Challa-Photos-600x600.webp",
     "contentUrl": "/__l5e/assets-v1/4945f7bf-73c8-49bc-ae51-b11838791a81/lake-chala-day-trip.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/lake-chala-day-trip/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/lake-chala-day-trip/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "lake-manyara",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [
+      "Family"
+    ],
+    "season": ""
   },
   {
     "slug": "lake-manyara-day-trip-safari",
@@ -387,27 +775,54 @@
     "description": "If you have only one day to spare, a Lake Manyara day trip is one of the best ways to taste a Tanzanian safari.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/10/Climbing-lion-Lake-Manyara-National-Park-600x600.png",
     "contentUrl": "/__l5e/assets-v1/8212fb54-79f3-4011-8fed-03392c460e73/lake-manyara-day-trip-safari.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/lake-manyara-day-trip-safari/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/lake-manyara-day-trip-safari/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "lake-manyara",
+      "kilimanjaro"
+    ],
+    "collections": [
+      "Family"
+    ],
+    "season": ""
   },
   {
     "slug": "last-minute-kilimanjaro-trek-marangu",
-    "title": "5 Days Last Minute Kilimanjaro Trek \u2013 Marangu Route 2026, 2027 & 2028",
+    "title": "5 Days Last Minute Kilimanjaro Trek – Marangu Route 2026, 2027 & 2028",
     "category": "trekking",
     "duration": "5 days",
-    "description": "The 5 Days Last Minute Kilimanjaro Trek is an exciting opportunity for adventurous travelers who want to climb Mount Kilimanjaro, Africa\u2019s highest mountain, even when their travel plans are made at short notice.",
+    "description": "The 5 Days Last Minute Kilimanjaro Trek is an exciting opportunity for adventurous travelers who want to climb Mount Kilimanjaro, Africa’s highest mountain, even when their travel plans are made at short notice.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/Top-best-kilimanjaro-group-joining-2025-2026-7-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/7b02ce57-d29e-406f-9fcb-54bfe38d48c9/last-minute-kilimanjaro-trek-marangu.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/last-minute-kilimanjaro-trek-marangu/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/last-minute-kilimanjaro-trek-marangu/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "materuni-waterfalls-coffee-tour",
     "title": "The Best Materuni Waterfalls & Coffee Tour 2026/2027/2028: Chagga Culture, Kilimanjaro Views and a Swim at the Falls",
     "category": "day-trips",
     "duration": "1 day",
-    "description": "The best Materuni Waterfalls & Coffee Tour 2026/2027/2028 is a relaxed, flavor-filled day trip from Moshi that brings together what travelers love most about Kilimanjaro country: Chagga culture, Kilimanjaro views and a refreshing ",
+    "description": "The best Materuni Waterfalls & Coffee Tour 2026/2027/2028 is a relaxed, flavor-filled day trip from Moshi that brings together what travelers love most about Kilimanjaro country: Chagga culture, Kilimanjaro views and a refreshing swim at the falls.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/10/image-materuni-600x600.webp",
     "contentUrl": "/__l5e/assets-v1/8eaf736f-b848-4130-8b88-0a506f9e3b8a/materuni-waterfalls-coffee-tour.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/materuni-waterfalls-coffee-tour/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/materuni-waterfalls-coffee-tour/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "tarangire",
+      "kilimanjaro"
+    ],
+    "collections": [
+      "Family"
+    ],
+    "season": ""
   },
   {
     "slug": "mkomazi-day-trip-from-moshi",
@@ -417,17 +832,37 @@
     "description": "The Best Mkomazi Day Trip from Moshi 2026/2027/2028 is a quiet, off-the-beaten-track safari in a park that most visitors never see.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/11/mkomazi-600x600.webp",
     "contentUrl": "/__l5e/assets-v1/0dfbe0c9-c710-40ba-8e46-f5fa2320cacc/mkomazi-day-trip-from-moshi.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/mkomazi-day-trip-from-moshi/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/mkomazi-day-trip-from-moshi/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "kilimanjaro",
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "ngorongoro-crater-day-trip-2027",
-    "title": "Ngorongoro Crater Day Trip from Arusha 2026, 2027 & 2028 \u2013 An Unforgettable Wonder of the World",
+    "title": "Ngorongoro Crater Day Trip from Arusha 2026, 2027 & 2028 – An Unforgettable Wonder of the World",
     "category": "day-trips",
     "duration": "Tailor-made",
-    "description": "For travelers with limited time who still want to witness one of Tanzania\u2019s greatest natural wonders, this Ngorongoro Crater Day Trip from Arusha 2026, 2027 & 2028 is an unforgettable wonder of the world, delivered in a single day",
+    "description": "For travelers with limited time who still want to witness one of Tanzania’s greatest natural wonders, this Ngorongoro Crater Day Trip from Arusha 2026, 2027 & 2028 is an unforgettable wonder of the world, delivered in a single day.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/05/Images-53-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/c92de299-2af2-4297-9bfd-77fcdbe2507a/ngorongoro-crater-day-trip-2027.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/ngorongoro-crater-day-trip-2027/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/ngorongoro-crater-day-trip-2027/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "ngorongoro",
+      "tarangire",
+      "lake-manyara"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "ngorongoro-crater-day-trip",
@@ -437,116 +872,225 @@
     "description": "The Ngorongoro Crater Day Trip from Arusha 2026/2027/2028 is a long, rewarding safari day that combines incredible wildlife, crater views and picnic lunch in one unforgettable journey.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/04/Images-53-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/dff95fdc-ae19-4962-b454-9a66bdedf4e4/ngorongoro-crater-day-trip.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/ngorongoro-crater-day-trip/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/ngorongoro-crater-day-trip/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "serengeti",
+      "ngorongoro",
+      "tarangire",
+      "lake-manyara",
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "northern-circuit-kilimanjaro-route",
     "title": "Excellent 10 Days Northern Circuit Kilimanjaro Climbing (2026 \\| 2027 & 2028)",
     "category": "trekking",
     "duration": "10 Days",
-    "description": "!Northern Circuit Kilimanjaro Climbing.",
+    "description": "Shira Plateu; Northern Circuit Kilimanjaro Climbing Contents # Excellent 10 Days Northern Circuit Kilimanjaro Climbing (2026 | 2027 & 2028) The Northern Circuit Kilimanjaro Climbing offers the highest chances of any circuit on the mountain if reaching Uhuru Peak is your top priority.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/09/Kilimanjaro-via-Northen-circuit-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/c32a537f-337d-42b6-91df-f871f991ea22/northern-circuit-kilimanjaro-route.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/northern-circuit-kilimanjaro-route/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/northern-circuit-kilimanjaro-route/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "tarangire-national-park-day-trip",
-    "title": "Tarangire National Park Day Trip 2026, 2027 & 2028 \u2013 A Perfect One-Day Elephant Safari",
+    "title": "Tarangire National Park Day Trip 2026, 2027 & 2028 – A Perfect One-Day Elephant Safari",
     "category": "day-trips",
     "duration": "Tailor-made",
     "description": "For travelers short on time but craving a genuine taste of the African bush, the Tarangire National Park Day Trip 2026, 2027 & 2028 is a perfect one-day elephant safari.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/Images-35-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/0e20911a-d7c0-411a-9d2f-e08a9328a8be/tarangire-national-park-day-trip.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/tarangire-national-park-day-trip/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/tarangire-national-park-day-trip/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "ngorongoro",
+      "tarangire",
+      "lake-manyara"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "the-best-1-day-chemka-hot-springs",
-    "title": "The Best 1 Day Chemka Hot Springs Tour from Arusha or Moshi \u2013 Amazing Tanzania Escape 2027/2028",
+    "title": "The Best 1 Day Chemka Hot Springs Tour from Arusha or Moshi – Amazing Tanzania Escape 2027/2028",
     "category": "day-trips",
     "duration": "1 day",
-    "description": "Discover one of Tanzania\u2019s most beautiful natural escapes with our 1 Day Chemka Hot Springs Tour from Arusha or Moshi.",
+    "description": "Discover one of Tanzania’s most beautiful natural escapes with our 1 Day Chemka Hot Springs Tour from Arusha or Moshi.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/chemka-daytrip3-b.jpg",
     "contentUrl": "/__l5e/assets-v1/20d3a663-d2df-4037-9b77-2a164a3adec2/the-best-1-day-chemka-hot-springs.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-1-day-chemka-hot-springs/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-1-day-chemka-hot-springs/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [
+      "Family"
+    ],
+    "season": ""
   },
   {
     "slug": "the-best-10-days-zanzibar-island",
-    "title": "The Best 10 Days Zanzibar Island Holiday 2026, 2027 & 2028 \u2013 Beaches, Culture & Adventure",
+    "title": "The Best 10 Days Zanzibar Island Holiday 2026, 2027 & 2028 – Beaches, Culture & Adventure",
     "category": "zanzibar",
     "duration": "10 days",
-    "description": "The 10 Days Zanzibar Island Holiday 2026, 2027 & 2028 is a wonderful tropical escape designed for travelers who want to experience the best of Zanzibar\u2019s beaches, culture, nature and ocean adventures.",
+    "description": "The 10 Days Zanzibar Island Holiday 2026, 2027 & 2028 is a wonderful tropical escape designed for travelers who want to experience the best of Zanzibar’s beaches, culture, nature and ocean adventures.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/steptodown.com469298-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/4e43783c-7a25-4479-bce4-26c8c4863752/the-best-10-days-zanzibar-island.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-10-days-zanzibar-island/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-10-days-zanzibar-island/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "zanzibar"
+    ],
+    "collections": [
+      "Honeymoon",
+      "Family"
+    ],
+    "season": ""
   },
   {
     "slug": "the-best-12-days-honeymoon-zanzibar",
-    "title": "404",
+    "title": "12 Day Zanzibar Honeymoon",
     "category": "zanzibar",
-    "duration": "Tailor-made",
-    "description": "404.",
-    "image": "https://relaxafricasafari.com/wp-content/plugins/gtranslate/flags/svg/en.svg",
-    "contentUrl": "/__l5e/assets-v1/e1b6586e-c229-4baa-9b78-85f46c94725c/the-best-12-days-honeymoon-zanzibar.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-12-days-honeymoon-zanzibar/"
+    "duration": "12 days",
+    "description": "A proposed tailor-made 12-day journey, adapted around your dates and interests by our local team.",
+    "image": "",
+    "contentUrl": "/__l5e/assets-v1/7f8984e9-a4cf-412d-87d5-86d6b8d82034/the-best-12-days-honeymoon-zanzibar-proposed.md",
+    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-12-days-honeymoon-zanzibar/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "zanzibar"
+    ],
+    "collections": [
+      "Honeymoon"
+    ],
+    "season": "",
+    "proposed": true
   },
   {
     "slug": "the-best-13-days-zanzibar-wildlife-safari",
-    "title": "404",
+    "title": "13 Day Wildlife Safari & Zanzibar",
     "category": "zanzibar",
-    "duration": "Tailor-made",
-    "description": "404.",
-    "image": "https://relaxafricasafari.com/wp-content/plugins/gtranslate/flags/svg/en.svg",
-    "contentUrl": "/__l5e/assets-v1/c590f48c-6d20-4c04-94a8-92a0d2978400/the-best-13-days-zanzibar-wildlife-safari.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-13-days-zanzibar-wildlife-safari/"
+    "duration": "13 days",
+    "description": "A proposed tailor-made 13-day journey, adapted around your dates and interests by our local team.",
+    "image": "",
+    "contentUrl": "/__l5e/assets-v1/c7186c92-9673-4325-bb51-186ef4333d6f/the-best-13-days-zanzibar-wildlife-safari-proposed.md",
+    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-13-days-zanzibar-wildlife-safari/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "tarangire",
+      "lake-manyara",
+      "serengeti",
+      "ngorongoro",
+      "zanzibar"
+    ],
+    "collections": [
+      "Safari & beach"
+    ],
+    "season": "",
+    "proposed": true
   },
   {
     "slug": "the-best-6-days-umbwe-route",
     "title": "The best 6 Days Umbwe Route 2026/2027",
     "category": "trekking",
     "duration": "6 days",
-    "description": "The Umbwe route is the shortest in terms of distance to Kilimanjaro\u2019s summit.",
+    "description": "The Umbwe route is the shortest in terms of distance to Kilimanjaro’s summit.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/7xm.xyz827150.jpg",
     "contentUrl": "/__l5e/assets-v1/fef6f977-f453-4b98-946e-d2de86d6fa41/the-best-6-days-umbwe-route.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-6-days-umbwe-route/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-6-days-umbwe-route/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "the-best-6-days-zanzibar-island",
-    "title": "The Best 6 Days Zanzibar Island Holiday 2026, 2027 & 2028 \u2013 Beaches, Culture & Adventure",
+    "title": "The Best 6 Days Zanzibar Island Holiday 2026, 2027 & 2028 – Beaches, Culture & Adventure",
     "category": "zanzibar",
     "duration": "6 days",
-    "description": "The 6 Days Zanzibar Island Holiday 2026, 2027 & 2028 is an unforgettable tropical escape combining beautiful beaches, fascinating Swahili culture, nature and exciting ocean adventures..",
+    "description": "The 6 Days Zanzibar Island Holiday 2026, 2027 & 2028 is an unforgettable tropical escape combining beautiful beaches, fascinating Swahili culture, nature and exciting ocean adventures.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/steptodown.com822897-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/432ec09f-08bf-4b96-9f59-9a335b807f1a/the-best-6-days-zanzibar-island.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-6-days-zanzibar-island/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-6-days-zanzibar-island/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "the-best-8-day-safari-holiday",
-    "title": "404",
+    "title": "8 Day Tanzania Safari Holiday",
     "category": "tanzania-safaris",
-    "duration": "Tailor-made",
-    "description": "404.",
-    "image": "https://relaxafricasafari.com/wp-content/plugins/gtranslate/flags/svg/en.svg",
-    "contentUrl": "/__l5e/assets-v1/9ff9b454-3556-4b0d-818a-970dee2410aa/the-best-8-day-safari-holiday.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-8-day-safari-holiday/"
+    "duration": "8 days",
+    "description": "A proposed tailor-made 8-day journey, adapted around your dates and interests by our local team.",
+    "image": "",
+    "contentUrl": "/__l5e/assets-v1/a5cb2c9d-6982-4b17-81f6-72680ef23242/the-best-8-day-safari-holiday-proposed.md",
+    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-8-day-safari-holiday/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "tarangire",
+      "lake-manyara",
+      "serengeti",
+      "ngorongoro"
+    ],
+    "collections": [],
+    "season": "",
+    "proposed": true
   },
   {
     "slug": "the-best-9-days-lemosho-shira-route",
-    "title": "The Best 9 Days Lemosho \u2013 Shira Route Kilimanjaro Climbing 2027/2028",
+    "title": "The Best 9 Days Lemosho – Shira Route Kilimanjaro Climbing 2027/2028",
     "category": "trekking",
     "duration": "9 days",
-    "description": "## Lemosho \u2013 Shira Route \u2013 9 Days.",
+    "description": "## Lemosho – Shira Route – 9 Days The Lemosho – Shira Route is one of the most scenic ways to climb Mount Kilimanjaro, offering a 9-day adventure through beautiful rainforest, the spectacular Shira Plateau and breathtaking alpine landscapes.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2021/09/Images-6-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/2d8647f8-99e5-4677-aec1-43b93cb3c738/the-best-9-days-lemosho-shira-route.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-9-days-lemosho-shira-route/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/the-best-9-days-lemosho-shira-route/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "kilimanjaro"
+    ],
+    "collections": [],
+    "season": ""
   },
   {
     "slug": "the-ultimate-7-days-zanzibar-island",
     "title": "The ultimate 7 Days Zanzibar Island Discovery and Beach Holiday 2026, 2027 & 2028",
     "category": "zanzibar",
     "duration": "7 days",
-    "description": "!The ultimate 7 Days Zanzibar.",
+    "description": "The ultimate 7 Days Zanzibar Island Discovery and Beach Holiday 2026, 2027 & 2028 Discover the beauty and diversity of Zanzibar with our 7 Days Zanzibar Island Discovery & Beach Holiday, a memorable journey combining historical exploration, cultural experiences, tropical nature, and relaxing beach escapes.",
     "image": "https://relaxafricasafari.com/wp-content/uploads/2026/04/Images-31-600x600.jpg",
     "contentUrl": "/__l5e/assets-v1/5069c8b2-93a3-4d35-9681-81af3b400cb2/the-ultimate-7-days-zanzibar-island.md",
-    "sourceUrl": "https://relaxafricasafari.com/booking/the-ultimate-7-days-zanzibar-island/"
+    "sourceUrl": "https://relaxafricasafari.com/booking/the-ultimate-7-days-zanzibar-island/",
+    "available": true,
+    "duplicateOf": "",
+    "destinations": [
+      "zanzibar"
+    ],
+    "collections": [],
+    "season": ""
   }
 ]

@@ -1,14 +1,9 @@
-# Website redesign
-- [x] Audit original homepage, contact, experience, package and article pages.
-- [ ] Create luxury homepage, shared navigation, experience and destination pages.
-- [ ] Preserve original package itineraries and articles at indexed URLs.
-- [ ] Implement and verify persistent multi-step safari enquiries.
-- [ ] Create secure staff enquiry management and CSV export.
-- [ ] Verify desktop and mobile journeys, SEO and access rules.
-- [ ] Authorise staff account — info@relaxafricasafari.com chosen; waiting for verified account.
-- [ ] Traveller and owner emails — waiting for a verified sending domain.
-- [ ] Import historical WordPress/Tally records — waiting for an export, if required.
-
-# Navigation and readability
-- [ ] Create distinctive floating navigation and editorial phone menu.
-- [ ] Increase small text sizes and verify phone and desktop layouts.
+# Master quality and conversion refinement
+- [ ] Fix five archived 404 itineraries, descriptions, duplicate Lemosho listing and internal content links; audit all 55 packages and seven articles.
+- [ ] Add curated catalogue filters and richer itinerary pages with expandable sections and destination map.
+- [ ] Complete eight-step planner, persistence, duplicate protection, confirmation and owner notification; include all five confirmed accommodation levels.
+- [ ] Complete protected staff sign-in, enquiry management, search, pagination and CSV export.
+- [ ] Refine destination, About, Contact and homepage presentation; correct metadata and sitemap.
+- [ ] Exercise all routes, package content, planner submission, mobile navigation and security.
+- [ ] Authorise info@relaxafricasafari.com after its account verifies ownership (account does not yet exist).
+- [ ] Traveller confirmation emails require a verified sending domain.
