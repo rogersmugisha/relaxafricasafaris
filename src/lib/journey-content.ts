@@ -24,7 +24,7 @@ export function journeySections(markdown:string){
 }
 export type Tour=(typeof tours)[number];
 export function curatedTours(){return tours.filter(t=>t.available&&!t.duplicateOf);}
-export function matchesTour(t:Tour,filters:{duration?:string;destination?:string;collection?:string;season?:string;q?:string}){
+export function matchesTour(t:Tour,filters:{duration?:string|undefined;destination?:string|undefined;collection?:string|undefined;season?:string|undefined;q?:string|undefined}){
  const days=parseInt(t.duration,10);
  return (!filters.duration||(filters.duration==='short'?days<=3:filters.duration==='week'?days>=4&&days<=7:days>=8))&&(!filters.destination||t.destinations.includes(filters.destination))&&(!filters.collection||t.collections.includes(filters.collection))&&(!filters.season||t.season===filters.season)&&(!filters.q||`${t.title} ${t.description}`.toLowerCase().includes(filters.q.toLowerCase()));
 }

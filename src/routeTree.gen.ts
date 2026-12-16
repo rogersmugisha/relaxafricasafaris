@@ -11,11 +11,13 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as SlugRouteImport } from './routes/$slug'
+import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as EnquiryConfirmationRouteImport } from './routes/enquiry-confirmation'
 import { Route as PlanRouteImport } from './routes/plan'
+import { Route as AuthenticatedAdminRouteImport } from './routes/_authenticated/admin'
 import { Route as BookingSlugRouteImport } from './routes/booking.$slug'
 import { Route as CategoriesSlugRouteImport } from './routes/categories.$slug'
 import { Route as CategoryTanzaniaSafariBlogRouteImport } from './routes/category.tanzania-safari-blog'
@@ -29,6 +31,10 @@ const IndexRoute = IndexRouteImport.update({
 const SlugRoute = SlugRouteImport.update({
   id: '/$slug',
   path: '/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
+  id: '/_authenticated',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutRoute = AboutRouteImport.update({
@@ -55,6 +61,11 @@ const PlanRoute = PlanRouteImport.update({
   id: '/plan',
   path: '/plan',
   getParentRoute: () => rootRouteImport,
+} as any)
+const AuthenticatedAdminRoute = AuthenticatedAdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 const BookingSlugRoute = BookingSlugRouteImport.update({
   id: '/booking/$slug',
@@ -86,6 +97,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/enquiry-confirmation': typeof EnquiryConfirmationRoute
   '/plan': typeof PlanRoute
+  '/admin': typeof AuthenticatedAdminRoute
   '/booking/$slug': typeof BookingSlugRoute
   '/categories/$slug': typeof CategoriesSlugRoute
   '/category/tanzania-safari-blog': typeof CategoryTanzaniaSafariBlogRoute
@@ -99,6 +111,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/enquiry-confirmation': typeof EnquiryConfirmationRoute
   '/plan': typeof PlanRoute
+  '/admin': typeof AuthenticatedAdminRoute
   '/booking/$slug': typeof BookingSlugRoute
   '/categories/$slug': typeof CategoriesSlugRoute
   '/category/tanzania-safari-blog': typeof CategoryTanzaniaSafariBlogRoute
@@ -107,12 +120,14 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
   '/$slug': typeof SlugRoute
   '/about': typeof AboutRoute
   '/auth': typeof AuthRoute
   '/contact': typeof ContactRoute
   '/enquiry-confirmation': typeof EnquiryConfirmationRoute
   '/plan': typeof PlanRoute
+  '/_authenticated/admin': typeof AuthenticatedAdminRoute
   '/booking/$slug': typeof BookingSlugRoute
   '/categories/$slug': typeof CategoriesSlugRoute
   '/category/tanzania-safari-blog': typeof CategoryTanzaniaSafariBlogRoute
@@ -128,6 +143,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/enquiry-confirmation'
     | '/plan'
+    | '/admin'
     | '/booking/$slug'
     | '/categories/$slug'
     | '/category/tanzania-safari-blog'
@@ -141,6 +157,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/enquiry-confirmation'
     | '/plan'
+    | '/admin'
     | '/booking/$slug'
     | '/categories/$slug'
     | '/category/tanzania-safari-blog'
@@ -148,12 +165,14 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/_authenticated'
     | '/$slug'
     | '/about'
     | '/auth'
     | '/contact'
     | '/enquiry-confirmation'
     | '/plan'
+    | '/_authenticated/admin'
     | '/booking/$slug'
     | '/categories/$slug'
     | '/category/tanzania-safari-blog'
@@ -162,6 +181,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
   SlugRoute: typeof SlugRoute
   AboutRoute: typeof AboutRoute
   AuthRoute: typeof AuthRoute
@@ -188,6 +208,13 @@ declare module '@tanstack/react-router' {
       path: '/$slug'
       fullPath: '/$slug'
       preLoaderRoute: typeof SlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated': {
+      id: '/_authenticated'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof AuthenticatedRouteRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -225,6 +252,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlanRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_authenticated/admin': {
+      id: '/_authenticated/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AuthenticatedAdminRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/booking/$slug': {
       id: '/booking/$slug'
       path: '/booking/$slug'
@@ -256,8 +290,20 @@ declare module '@tanstack/react-router' {
   }
 }
 
+interface AuthenticatedRouteRouteChildren {
+  AuthenticatedAdminRoute: typeof AuthenticatedAdminRoute
+}
+
+const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
+  AuthenticatedAdminRoute: AuthenticatedAdminRoute,
+}
+
+const AuthenticatedRouteRouteWithChildren =
+  AuthenticatedRouteRoute._addFileChildren(AuthenticatedRouteRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
   SlugRoute: SlugRoute,
   AboutRoute: AboutRoute,
   AuthRoute: AuthRoute,
